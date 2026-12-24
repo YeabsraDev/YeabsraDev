@@ -1,11 +1,11 @@
 
+<h1>Hey, I'm Yeabsra 👋</h1>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3" width="100%" alt="divider" />
 </div>
 
 <br />
-
-<h3 align="center">Hey, I'm Yeabsra 👋🇪🇹</h3>
 
 <p align="center">
   I'm an aspiring <strong>Full-Stack Developer and Tech Content Creator</strong> from Ethiopia.

@@ -7,15 +7,15 @@
 
 <br />
 
-<p align="center">
+<p align="">
   I'm an aspiring <strong>Full-Stack Developer and Tech Content Creator</strong> from Ethiopia.
 </p>
 
-<p align="center">
+<p align="">
   My dream is to inspire more Ethiopians to explore technology, software development, and online business.
 </p>
 
-<p align="center">
+<p align="">
   I share my journey in <strong>Amharic on TikTok</strong> to inspire my home country, and document my learning and projects on <strong>GitHub</strong> to show my growth to the global developer community.
 </p>
 

@@ -28,19 +28,17 @@
 - Learning JavaScript and web development.
 - Building projects and growing towards Full-Stack Development.
 
-<br />
 
 <h4>Technologies &amp; Tools</h4>
 
 - **Learning:** HTML, CSS, JavaScript, Git & GitHub.
 - **Exploring next:** React, Node.js, Express.js & MongoDB.
 
-<br />
 
 <h4>Connect with me</h4>
 
-- **TikTok:** [@yeabsra_dev](https://www.tiktok.com/@yeabsra_dev)
 - **Email:** yeabsra1104@gmail.com
+- **TikTok:** [@yeabsra_dev](https://www.tiktok.com/@yeabsra_dev)
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C2FF,50:2CB67D,100:7F5AF0&height=3" width="100%" alt="divider" />

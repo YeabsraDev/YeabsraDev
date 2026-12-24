@@ -23,8 +23,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3" width="100%" alt="divider" />
 </div>
 
-<br />
-
 <h4>Currently working on</h4>
 
 - Learning JavaScript and web development.

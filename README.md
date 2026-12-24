@@ -1,46 +1,46 @@
-<h1>Hey, I'm Yeabsra 👋</h1>
+<table>
+<tr>
+<td width="180" valign="top" align="center">
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3" width="100%" alt="divider" />
-</div>
+<img src="https://github.com/USERNAME.png" width="140" alt="Yeabsra" />
 
-<br />
+</td>
+<td valign="top">
 
-<p align="">
-  I'm an aspiring <strong>Full-Stack Developer and Tech Content Creator</strong> from Ethiopia.
-</p>
+## Hey, I'm Yeabsra 👋🇪🇹
 
-<p align="">
-  My dream is to inspire more Ethiopians to explore technology, software development, and online business.
-</p>
+I'm an aspiring **Full-Stack Developer and Tech Content Creator** from Ethiopia.
 
-<p align="">
-  I share my journey in <strong>Amharic on TikTok</strong> to inspire my home country, and document my learning and projects on <strong>GitHub</strong> to show my growth to the global developer community.
-</p>
+My dream is to inspire more Ethiopians to explore technology, software development, and online business.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3" width="100%" alt="divider" />
-</div>
+I share my journey in **Amharic on TikTok** to inspire my home country, and document my learning and projects on **GitHub** to show my growth to the global developer community.
 
-<h4>Currently working on</h4>
+</td>
+</tr>
+</table>
+
+---
+
+### Currently working on
 
 - Learning JavaScript and web development.
 - Building projects and growing towards Full-Stack Development.
 
-
-<h4>Technologies &amp; Tools</h4>
+### Technologies & Tools
 
 - **Learning:** HTML, CSS, JavaScript, Git & GitHub.
 - **Exploring next:** React, Node.js, Express.js & MongoDB.
 
+### Connect with me
 
-<h4>Connect with me</h4>
+<a href="https://www.tiktok.com/@yeabsra_dev">
+  <img src="https://img.shields.io/badge/TikTok%3A-@yeabsra__dev-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok: @yeabsra_dev" />
+</a>
+&nbsp;
+<a href="mailto:yeabsra1104@gmail.com">
+  <img src="https://img.shields.io/badge/Email%3A-yeabsra1104@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email: yeabsra1104@gmail.com" />
+</a>
 
-- **Email:** yeabsra1104@gmail.com
-- **TikTok:** [@yeabsra_dev](https://www.tiktok.com/@yeabsra_dev)
+---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C2FF,50:2CB67D,100:7F5AF0&height=3" width="100%" alt="divider" />
-</div>
-
-<br />
+*Learn. Build. Inspire. 🇪🇹*

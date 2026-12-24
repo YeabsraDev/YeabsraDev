@@ -1,6 +1,9 @@
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=220&section=header" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3" width="100%" alt="divider" />
 </div>
+
+<br />
 
 <h3 align="center">Hey, I'm Yeabsra 👋🇪🇹</h3>
 
@@ -47,10 +50,4 @@
 
 <br />
 
-<p align="center">
-  <em>Learn. Build. Inspire. 🇪🇹</em>
-</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:2CB67D,100:7F5AF0&height=150&section=footer&reversal=true" width="100%" alt="footer" />
-</div>

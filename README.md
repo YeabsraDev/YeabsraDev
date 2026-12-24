@@ -41,15 +41,8 @@ I share my journey in **Amharic on TikTok** to inspire my home country, and docu
 
 #### Connect with me
 
-<a href="mailto:yeabsra1104@gmail.com">
-  <img src="https://img.shields.io/badge/Email%3A-yeabsra1104@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email: yeabsra1104@gmail.com" />
-</a>
-&nbsp;
-<a href="https://www.tiktok.com/@yeabsra_dev">
-  <img src="https://img.shields.io/badge/TikTok%3A-@yeabsra__dev-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok: @yeabsra_dev" />
-</a>
-
-
+- **Email:** [yeabsra1104@gmail.com](mailto:yeabsra1104@gmail.com)
+- **TikTok:** [@yeabsra_dev](https://www.tiktok.com/@yeabsra_dev)
 
 <br />
 
